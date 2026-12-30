@@ -1,0 +1,36 @@
+{
+  "name": "2027 计划本",
+  "short_name": "2027 计划本",
+  "description": "记录每月的收入、读书和运动，查看年度目标。",
+  "lang": "zh-CN",
+  "categories": [
+    "productivity",
+    "lifestyle"
+  ],
+  "prefer_related_applications": false,
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f3f8",
+  "theme_color": "#f2f3f8",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "purpose": "any",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "purpose": "any",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
